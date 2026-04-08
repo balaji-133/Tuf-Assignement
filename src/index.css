@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --theme-primary: #3b82f6;
+  --theme-glow: rgba(59, 130, 246, 0.4);
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white font-sans antialiased;
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Full screen experience, no scrolling outside */
+  }
+}
+
+/* Hide scrollbars for the notes area but allow scroll */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+.glass-panel {
+  @apply bg-black/30 backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.3)];
+}
+
+.calendar-3d-wrapper {
+  perspective: 1200px;
+}
